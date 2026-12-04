@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="public/assets/logo/arborvision-logo.png" alt="ArborVision logo" width="240" />
+</p>
+
 # ArborVision 🌳
 
 **A local tree-monitoring dashboard for reviewing tree records and analyzing recorded field video with GPS tracks.** The React dashboard connects to a FastAPI service that stores records in SQLite and runs YOLO tracking on uploaded video and GPX data.
