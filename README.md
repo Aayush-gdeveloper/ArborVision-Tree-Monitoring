@@ -1,5 +1,14 @@
 <p align="center">
-  <img src="public/assets/logo/arborvision-logo.png" alt="ArborVision logo" width="240" />
+  <img src="public/assets/logo/arborvision-logo.png" alt="ArborVision logo" width="220" />
+</p>
+
+<p align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Space+Grotesk&weight=600&size=24&pause=1300&color=2E8B57&center=true&vCenter=true&width=760&lines=Tree+monitoring%2C+with+clearer+field+insight;From+recorded+video+to+mapped+tree+data;A+green+workspace+for+arboriculture" alt="Animated text: tree monitoring with clearer field insight" />
+</p>
+
+<p align="center">
+  <img src="https://img.shields.io/badge/FOCUSED_ON-URBAN_FORESTRY-2E8B57?style=for-the-badge" alt="Focused on urban forestry" />
+  <img src="https://img.shields.io/badge/STACK-REACT_%2B_FASTAPI-1F6F50?style=for-the-badge" alt="React and FastAPI" />
 </p>
 
 # ArborVision 🌳
