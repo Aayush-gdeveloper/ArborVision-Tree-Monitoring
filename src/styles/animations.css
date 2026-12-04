@@ -1,0 +1,52 @@
+@keyframes av-page-enter {
+  from { opacity: 0; transform: translateY(10px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+@keyframes av-card-enter {
+  from { opacity: 0; transform: translateY(8px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+@keyframes av-green-sheen {
+  0%, 100% { background-position: 0% 50%; }
+  50% { background-position: 100% 50%; }
+}
+
+.control-room .control-content > :where(.dashboard-page, .database-page, .connections-page, .control-page, .alerts-page, .environment-page, .tree-map-page, .live-tracking-page, .support-page) {
+  animation: av-page-enter 420ms cubic-bezier(.2, .75, .25, 1) both;
+}
+
+.control-room .control-content :where(.stat-card, .dashboard-panel, .database-summary-card, .connection-summary-card, .alert-summary-card, .environment-panel, .analysis-card, .pipeline-card, .tree-map-layout, .connection-card) {
+  animation: av-card-enter 480ms cubic-bezier(.2, .75, .25, 1) both;
+}
+
+.control-room .control-content :where(.stat-card, .dashboard-panel, .database-summary-card, .connection-summary-card, .alert-summary-card, .environment-panel, .analysis-card, .pipeline-card, .tree-map-layout, .connection-card) {
+  transition: transform 220ms ease, box-shadow 220ms ease, border-color 220ms ease;
+}
+
+.control-room .control-content :where(.stat-card, .connection-card, button.tree-map-summary-item):hover {
+  transform: translateY(-3px);
+  box-shadow: 0 12px 28px rgba(13, 58, 29, 0.17);
+}
+
+.control-room .nav-item { transition: transform 180ms ease, color 180ms ease, background-color 180ms ease; }
+.control-room .nav-item:hover { transform: translateX(3px); }
+
+.control-room .sidebar-brand img { animation: av-brand-breathe 5s ease-in-out infinite; }
+@keyframes av-brand-breathe {
+  0%, 100% { filter: drop-shadow(0 0 0 rgba(144, 250, 62, 0)); }
+  50% { filter: drop-shadow(0 0 5px rgba(144, 250, 62, .24)); }
+}
+
+.control-room .sidebar .nav-item.active { background-size: 180% 180%; animation: av-green-sheen 8s ease-in-out infinite; }
+
+@media (prefers-reduced-motion: reduce) {
+  .control-room *, .control-room *::before, .control-room *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    scroll-behavior: auto !important;
+    transition-duration: 0.01ms !important;
+  }
+}
+

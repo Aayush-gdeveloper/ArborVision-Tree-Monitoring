@@ -1,0 +1,869 @@
+/* =========================================================
+   ARBORVISION — CONNECTIONS
+   ========================================================= */
+
+.connections-page {
+  width: 100%;
+  max-width: 1550px;
+  margin: 0 auto;
+  color: #edf2ed;
+}
+
+
+/* =========================================================
+   HEADER
+   ========================================================= */
+
+.connections-header {
+  display: flex;
+  align-items: flex-end;
+  justify-content: space-between;
+  gap: 25px;
+  margin-bottom: 24px;
+}
+
+
+.connections-eyebrow {
+  margin-bottom: 9px;
+  color: #91ca45;
+  font-size: 8px;
+  font-weight: 600;
+  letter-spacing: 2px;
+}
+
+
+.connections-header h1 {
+  margin: 0;
+  color: #eef3ee;
+  font-size: 34px;
+  font-weight: 300;
+  letter-spacing: -1px;
+}
+
+
+.connections-header p {
+  margin-top: 8px;
+  color: #77847c;
+  font-size: 11px;
+}
+
+
+.connections-header-actions {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+
+.network-state,
+.connections-refresh {
+  height: 34px;
+  padding: 0 11px;
+  display: flex;
+  align-items: center;
+  gap: 7px;
+  border: 1px solid rgba(180, 195, 185, 0.08);
+  background: transparent;
+  color: #657269;
+  font-size: 6px;
+  font-weight: 600;
+  letter-spacing: 0.9px;
+}
+
+
+.network-state span {
+  width: 6px;
+  height: 6px;
+  border-radius: 50%;
+  background: #91ca45;
+  box-shadow: 0 0 7px rgba(143, 202, 66, 0.45);
+}
+
+
+.connections-refresh {
+  cursor: pointer;
+}
+
+
+.connections-refresh:hover {
+  color: #91ca45;
+  border-color: rgba(143, 202, 66, 0.18);
+}
+
+
+.refresh-spin {
+  animation: connection-spin 0.9s linear infinite;
+}
+
+
+@keyframes connection-spin {
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+
+/* =========================================================
+   SUMMARY
+   ========================================================= */
+
+.connections-summary {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 10px;
+  margin-bottom: 10px;
+}
+
+
+.connection-summary-card {
+  min-height: 85px;
+  padding: 16px;
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  border: 1px solid rgba(180, 195, 185, 0.08);
+  background: rgba(11, 18, 14, 0.8);
+}
+
+
+.summary-symbol {
+  width: 34px;
+  height: 34px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: #68776d;
+  border: 1px solid rgba(180, 195, 185, 0.08);
+}
+
+
+.summary-symbol.connected {
+  color: #7d9c65;
+}
+
+
+.summary-symbol.warning {
+  color: #a29458;
+}
+
+
+.summary-symbol.offline {
+  color: #a45d52;
+}
+
+
+.connection-summary-card > div:last-child {
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+}
+
+
+.connection-summary-card strong {
+  color: #d4ddd6;
+  font-size: 22px;
+  font-weight: 300;
+}
+
+
+.connection-summary-card span {
+  color: #556259;
+  font-size: 6px;
+  font-weight: 600;
+  letter-spacing: 1px;
+}
+
+
+/* =========================================================
+   NETWORK HEALTH
+   ========================================================= */
+
+.network-health {
+  min-height: 73px;
+  padding: 0 18px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  border: 1px solid rgba(143, 202, 66, 0.1);
+  background: rgba(143, 202, 66, 0.022);
+  margin-bottom: 10px;
+}
+
+
+.network-health-left {
+  display: flex;
+  align-items: center;
+  gap: 11px;
+}
+
+
+.network-health-icon {
+  width: 35px;
+  height: 35px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: #819b6d;
+  border: 1px solid rgba(143, 202, 66, 0.12);
+}
+
+
+.network-health-left > div:last-child {
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+}
+
+
+.network-health-left span {
+  color: #56635a;
+  font-size: 6px;
+  letter-spacing: 1px;
+}
+
+
+.network-health-left strong {
+  color: #829f6a;
+  font-size: 9px;
+  font-weight: 600;
+  letter-spacing: 1px;
+}
+
+
+.health-metrics {
+  display: flex;
+  align-items: center;
+  gap: 35px;
+}
+
+
+.health-metrics div {
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+}
+
+
+.health-metrics span {
+  color: #536057;
+  font-size: 6px;
+  letter-spacing: 1px;
+}
+
+
+.health-metrics strong {
+  color: #87958c;
+  font-family: monospace;
+  font-size: 9px;
+  font-weight: 400;
+}
+
+
+/* =========================================================
+   TOOLBAR
+   ========================================================= */
+
+.connections-toolbar {
+  min-height: 66px;
+  padding: 0 18px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  border: 1px solid rgba(180, 195, 185, 0.08);
+  background: rgba(11, 18, 14, 0.8);
+  margin-bottom: 10px;
+}
+
+
+.connections-toolbar-kicker {
+  margin-bottom: 5px;
+  color: #58655c;
+  font-size: 6px;
+  font-weight: 600;
+  letter-spacing: 1.4px;
+}
+
+
+.connections-toolbar h2 {
+  margin: 0;
+  color: #d4ddd6;
+  font-size: 13px;
+  font-weight: 500;
+}
+
+
+.connection-filters {
+  display: flex;
+  gap: 4px;
+}
+
+
+.connection-filters button {
+  height: 27px;
+  padding: 0 9px;
+  border: 1px solid rgba(180, 195, 185, 0.07);
+  background: transparent;
+  color: #56635a;
+  cursor: pointer;
+  font-size: 5px;
+  font-weight: 600;
+  letter-spacing: 0.8px;
+}
+
+
+.connection-filters button:hover,
+.connection-filters .connection-filter-active {
+  border-color: rgba(143, 202, 66, 0.18);
+  color: #87a26f;
+  background: rgba(143, 202, 66, 0.03);
+}
+
+
+/* =========================================================
+   CONNECTION GRID
+   ========================================================= */
+
+.connections-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 10px;
+}
+
+
+.connection-card {
+  min-height: 235px;
+  padding: 17px;
+  box-sizing: border-box;
+  border: 1px solid rgba(180, 195, 185, 0.08);
+  background: rgba(11, 18, 14, 0.82);
+  cursor: pointer;
+  transition:
+    border-color 0.15s ease,
+    background 0.15s ease;
+}
+
+
+.connection-card:hover {
+  border-color: rgba(143, 202, 66, 0.14);
+  background: rgba(143, 202, 66, 0.018);
+}
+
+
+.status-card-warning {
+  border-color: rgba(164, 124, 66, 0.1);
+}
+
+
+.status-card-offline {
+  border-color: rgba(164, 81, 67, 0.1);
+}
+
+
+.connection-card-top {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+}
+
+
+.connection-icon {
+  width: 39px;
+  height: 39px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: #718667;
+  border: 1px solid rgba(180, 195, 185, 0.08);
+}
+
+
+.status-card-warning .connection-icon {
+  color: #9c8855;
+}
+
+
+.status-card-offline .connection-icon {
+  color: #a05c52;
+}
+
+
+.connection-status {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  font-size: 6px;
+  font-weight: 600;
+  letter-spacing: 1px;
+}
+
+
+.connection-status span {
+  width: 5px;
+  height: 5px;
+  border-radius: 50%;
+}
+
+
+.status-connected {
+  color: #799760;
+}
+
+
+.status-connected span {
+  background: #91ca45;
+}
+
+
+.status-warning {
+  color: #a19155;
+}
+
+
+.status-warning span {
+  background: #a19155;
+}
+
+
+.status-offline {
+  color: #a25c51;
+}
+
+
+.status-offline span {
+  background: #a25c51;
+}
+
+
+/* =========================================================
+   CONTENT
+   ========================================================= */
+
+.connection-card-content {
+  margin-top: 17px;
+}
+
+
+.connection-type {
+  margin-bottom: 5px;
+  color: #4f5d54;
+  font-size: 5px;
+  font-weight: 600;
+  letter-spacing: 1px;
+}
+
+
+.connection-card-content h3 {
+  margin: 0;
+  color: #aeb9b0;
+  font-size: 11px;
+  font-weight: 500;
+}
+
+
+.connection-card-content p {
+  max-width: 500px;
+  margin: 7px 0 0;
+  color: #59665d;
+  font-size: 7px;
+  line-height: 1.6;
+}
+
+
+/* =========================================================
+   DATA
+   ========================================================= */
+
+.connection-data {
+  margin-top: 17px;
+  display: grid;
+  grid-template-columns: 0.7fr 0.7fr 1.2fr;
+  border-top: 1px solid rgba(180, 195, 185, 0.055);
+  border-bottom: 1px solid rgba(180, 195, 185, 0.055);
+}
+
+
+.connection-data div {
+  min-height: 49px;
+  padding: 9px 8px;
+  box-sizing: border-box;
+  border-right: 1px solid rgba(180, 195, 185, 0.05);
+}
+
+
+.connection-data div:last-child {
+  border-right: none;
+}
+
+
+.connection-data span,
+.connection-data strong {
+  display: block;
+}
+
+
+.connection-data span {
+  color: #4f5d54;
+  font-size: 5px;
+  letter-spacing: 0.8px;
+}
+
+
+.connection-data strong {
+  margin-top: 6px;
+  color: #7f8d84;
+  font-family: monospace;
+  font-size: 7px;
+  font-weight: 400;
+}
+
+
+/* =========================================================
+   FOOTER
+   ========================================================= */
+
+.connection-card-footer {
+  height: 38px;
+  display: flex;
+  align-items: flex-end;
+  justify-content: space-between;
+}
+
+
+.connection-card-footer span {
+  color: #59665d;
+  font-size: 5px;
+  font-weight: 600;
+  letter-spacing: 0.9px;
+}
+
+
+.connection-card-footer svg {
+  color: #4f5d54;
+}
+
+
+/* =========================================================
+   DRAWER
+   ========================================================= */
+
+.connection-overlay {
+  position: fixed;
+  inset: 0;
+  z-index: 1000;
+  display: flex;
+  justify-content: flex-end;
+  background: rgba(0, 0, 0, 0.58);
+  backdrop-filter: blur(3px);
+}
+
+
+.connection-drawer {
+  width: 420px;
+  max-width: 90vw;
+  height: 100%;
+  padding: 25px;
+  box-sizing: border-box;
+  overflow-y: auto;
+  border-left: 1px solid rgba(180, 195, 185, 0.09);
+  background: #0b120e;
+  box-shadow: -20px 0 60px rgba(0, 0, 0, 0.3);
+}
+
+
+.connection-drawer-header {
+  display: flex;
+  justify-content: space-between;
+  padding-bottom: 20px;
+  border-bottom: 1px solid rgba(180, 195, 185, 0.08);
+}
+
+
+.connection-drawer-header span {
+  color: #59665d;
+  font-size: 6px;
+  letter-spacing: 1.5px;
+}
+
+
+.connection-drawer-header h2 {
+  margin: 7px 0 0;
+  color: #e0e8e1;
+  font-size: 23px;
+  font-weight: 300;
+}
+
+
+.connection-drawer-header button {
+  width: 30px;
+  height: 30px;
+  border: 1px solid rgba(180, 195, 185, 0.08);
+  background: transparent;
+  color: #6b786f;
+  cursor: pointer;
+  font-size: 17px;
+}
+
+
+.drawer-service {
+  margin: 20px 0;
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+
+.drawer-service-icon {
+  width: 43px;
+  height: 43px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: #80996d;
+  border: 1px solid rgba(143, 202, 66, 0.12);
+}
+
+
+.drawer-service > div:last-child {
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+}
+
+
+.drawer-service span {
+  color: #59665d;
+  font-size: 6px;
+  letter-spacing: 1px;
+}
+
+
+.drawer-service strong {
+  color: #aeb9b0;
+  font-size: 11px;
+  font-weight: 500;
+}
+
+
+.drawer-connection-status {
+  min-height: 61px;
+  padding: 0 13px;
+  display: flex;
+  align-items: center;
+  gap: 11px;
+  border: 1px solid rgba(143, 202, 66, 0.1);
+  background: rgba(143, 202, 66, 0.025);
+}
+
+
+.drawer-status-warning {
+  border-color: rgba(164, 124, 66, 0.15);
+  background: rgba(164, 124, 66, 0.025);
+}
+
+
+.drawer-status-offline {
+  border-color: rgba(164, 81, 67, 0.15);
+  background: rgba(164, 81, 67, 0.025);
+}
+
+
+.drawer-connection-status > div {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+
+.drawer-connection-status span {
+  color: #59665d;
+  font-size: 6px;
+  letter-spacing: 1px;
+}
+
+
+.drawer-connection-status strong {
+  color: #83a16a;
+  font-size: 8px;
+  letter-spacing: 1px;
+}
+
+
+.drawer-status-warning strong {
+  color: #a19056;
+}
+
+
+.drawer-status-offline strong {
+  color: #a25d52;
+}
+
+
+/* =========================================================
+   DRAWER DETAILS
+   ========================================================= */
+
+.drawer-connection-details {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  margin-top: 17px;
+}
+
+
+.drawer-connection-details div {
+  min-height: 68px;
+  padding: 13px 6px;
+  border-top: 1px solid rgba(180, 195, 185, 0.055);
+}
+
+
+.drawer-connection-details span {
+  display: block;
+  color: #4f5d54;
+  font-size: 6px;
+  letter-spacing: 1px;
+}
+
+
+.drawer-connection-details strong {
+  display: block;
+  margin-top: 6px;
+  color: #89968d;
+  font-family: monospace;
+  font-size: 8px;
+  font-weight: 400;
+}
+
+
+/* =========================================================
+   DRAWER ACTIONS
+   ========================================================= */
+
+.drawer-connection-actions {
+  margin-top: 22px;
+  display: flex;
+  flex-direction: column;
+  gap: 7px;
+}
+
+
+.drawer-connection-actions button {
+  height: 39px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 7px;
+  cursor: pointer;
+  font-size: 6px;
+  font-weight: 600;
+  letter-spacing: 1px;
+}
+
+
+.reconnect-button {
+  border: 1px solid rgba(143, 202, 66, 0.2);
+  background: rgba(143, 202, 66, 0.04);
+  color: #91ca45;
+}
+
+
+.configure-button {
+  border: 1px solid rgba(180, 195, 185, 0.08);
+  background: transparent;
+  color: #6e7b72;
+}
+
+
+/* =========================================================
+   FOOTER
+   ========================================================= */
+
+.connections-footer {
+  min-height: 43px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  color: #4c5951;
+  font-size: 6px;
+  letter-spacing: 0.8px;
+}
+
+
+.connections-footer div {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}
+
+
+/* =========================================================
+   RESPONSIVE
+   ========================================================= */
+
+@media (max-width: 1000px) {
+
+  .connections-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .connections-summary {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+}
+
+
+@media (max-width: 750px) {
+
+  .connections-header {
+    align-items: flex-start;
+    flex-direction: column;
+  }
+
+  .connections-header-actions {
+    width: 100%;
+  }
+
+  .network-state,
+  .connections-refresh {
+    flex: 1;
+    justify-content: center;
+  }
+
+  .network-health {
+    align-items: flex-start;
+    flex-direction: column;
+    gap: 15px;
+    padding: 15px;
+  }
+
+  .health-metrics {
+    width: 100%;
+    justify-content: space-between;
+  }
+
+}
+
+
+@media (max-width: 550px) {
+
+  .connections-summary {
+    grid-template-columns: 1fr;
+  }
+
+  .connections-toolbar {
+    align-items: flex-start;
+    flex-direction: column;
+    gap: 12px;
+    padding: 15px;
+  }
+
+  .connection-filters {
+    width: 100%;
+    overflow-x: auto;
+  }
+
+  .connections-header h1 {
+    font-size: 29px;
+  }
+
+}

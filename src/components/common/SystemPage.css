@@ -1,0 +1,344 @@
+.system-page {
+  width: 100%;
+  max-width: 1500px;
+
+  margin: 0 auto;
+}
+
+
+/* Header */
+
+.system-page-header {
+  display: flex;
+  align-items: flex-end;
+  justify-content: space-between;
+
+  gap: 30px;
+
+  margin-bottom: 30px;
+}
+
+
+.system-page-eyebrow {
+  color: #91ca45;
+
+  font-size: 8px;
+  font-weight: 600;
+
+  letter-spacing: 2px;
+
+  margin-bottom: 10px;
+}
+
+
+.system-page-header h1 {
+  margin: 0;
+
+  color: #edf2ed;
+
+  font-size: 34px;
+  font-weight: 300;
+
+  letter-spacing: -1px;
+}
+
+
+.system-page-header p {
+  max-width: 650px;
+
+  margin-top: 8px;
+
+  color: #7d8981;
+
+  font-size: 11px;
+
+  line-height: 1.7;
+}
+
+
+/* Status */
+
+.module-status {
+  flex-shrink: 0;
+
+  display: flex;
+  align-items: center;
+
+  gap: 8px;
+
+  padding: 9px 13px;
+
+  border: 1px solid rgba(143, 202, 66, 0.14);
+
+  color: #7c9574;
+
+  font-size: 7px;
+  font-weight: 600;
+
+  letter-spacing: 1.4px;
+}
+
+
+.module-status span {
+  width: 6px;
+  height: 6px;
+
+  border-radius: 50%;
+
+  background: #91ca45;
+
+  box-shadow: 0 0 8px rgba(143, 202, 66, 0.5);
+}
+
+
+/* Grid */
+
+.system-module-grid {
+  display: grid;
+
+  grid-template-columns: minmax(0, 2fr) minmax(280px, 1fr);
+
+  gap: 15px;
+}
+
+
+/* Panels */
+
+.module-panel {
+  min-height: 430px;
+
+  padding: 25px;
+
+  border: 1px solid rgba(180, 195, 185, 0.09);
+
+  background:
+    linear-gradient(
+      145deg,
+      rgba(17, 27, 21, 0.78),
+      rgba(10, 16, 13, 0.72)
+    );
+
+  position: relative;
+}
+
+
+.module-main {
+  overflow: hidden;
+}
+
+
+.module-main::before {
+  content: "";
+
+  position: absolute;
+
+  width: 500px;
+  height: 500px;
+
+  border-radius: 50%;
+
+  left: 50%;
+  top: 50%;
+
+  transform: translate(-50%, -50%);
+
+  border: 1px solid rgba(143, 202, 66, 0.04);
+
+  box-shadow:
+    0 0 0 70px rgba(143, 202, 66, 0.012),
+    0 0 0 140px rgba(143, 202, 66, 0.008);
+}
+
+
+/* Code */
+
+.module-code {
+  position: absolute;
+
+  top: 22px;
+  right: 25px;
+
+  color: #435d3b;
+
+  font-size: 8px;
+
+  font-weight: 600;
+
+  letter-spacing: 2px;
+}
+
+
+/* Center */
+
+.module-center {
+  position: absolute;
+
+  top: 50%;
+  left: 50%;
+
+  transform: translate(-50%, -50%);
+
+  width: min(450px, 80%);
+
+  text-align: center;
+
+  z-index: 2;
+}
+
+
+.module-icon {
+  width: 55px;
+  height: 55px;
+
+  margin: 0 auto 22px;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  border: 1px solid rgba(143, 202, 66, 0.22);
+
+  background: rgba(143, 202, 66, 0.035);
+
+  color: #91ca45;
+
+  font-size: 9px;
+  font-weight: 600;
+
+  letter-spacing: 1px;
+}
+
+
+.module-center h2 {
+  margin: 0;
+
+  color: #dce4dd;
+
+  font-size: 21px;
+
+  font-weight: 300;
+}
+
+
+.module-center p {
+  margin-top: 10px;
+
+  color: #68766e;
+
+  font-size: 10px;
+
+  line-height: 1.7;
+}
+
+
+/* Side panel */
+
+.panel-label {
+  color: #69766e;
+
+  font-size: 8px;
+  font-weight: 600;
+
+  letter-spacing: 1.8px;
+
+  padding-bottom: 18px;
+
+  border-bottom: 1px solid rgba(180, 195, 185, 0.08);
+}
+
+
+.status-value {
+  display: flex;
+  align-items: center;
+
+  gap: 8px;
+
+  margin: 25px 0;
+
+  color: #8ebd56;
+
+  font-size: 9px;
+  font-weight: 600;
+
+  letter-spacing: 1px;
+}
+
+
+.status-value span {
+  width: 7px;
+  height: 7px;
+
+  border-radius: 50%;
+
+  background: #91ca45;
+
+  box-shadow: 0 0 9px rgba(143, 202, 66, 0.5);
+}
+
+
+.panel-line {
+  height: 1px;
+
+  background: rgba(180, 195, 185, 0.07);
+
+  margin-bottom: 5px;
+}
+
+
+.panel-row {
+  min-height: 52px;
+
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+
+  border-bottom: 1px solid rgba(180, 195, 185, 0.06);
+}
+
+
+.panel-row span {
+  color: #556159;
+
+  font-size: 7px;
+
+  letter-spacing: 1.2px;
+}
+
+
+.panel-row strong {
+  color: #88958d;
+
+  font-size: 8px;
+
+  font-weight: 500;
+}
+
+
+@media (max-width: 850px) {
+
+  .system-page-header {
+    align-items: flex-start;
+
+    flex-direction: column;
+  }
+
+  .system-module-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+
+@media (max-width: 600px) {
+
+  .system-page-header h1 {
+    font-size: 29px;
+  }
+
+  .module-panel {
+    min-height: 380px;
+  }
+
+  .module-center {
+    width: 75%;
+  }
+}

@@ -1,0 +1,248 @@
+/* ArborVision green palette, drawn from the supplied light-to-forest swatches. */
+.control-room {
+  text-align: left;
+  --av-leaf: #83c928;
+  --av-lime: #b8e34b;
+  --av-spring: #46b92f;
+  --av-forest: #176b24;
+  --av-deep: #0c321d;
+  --av-ink: #173321;
+  --av-muted: #52695a;
+  --av-border: #d6e4d0;
+  --av-light: #f4f8ef;
+}
+
+.control-room:not(.map-light) {
+  --av-ink: #edf6e9;
+  --av-muted: #b1c2b0;
+  --av-border: #2c472d;
+  --av-light: #111b13;
+  --av-accent-gradient: linear-gradient(115deg, #90fa3e 0%, #54ce61 48%, #21996c 100%);
+  background: linear-gradient(135deg, rgba(144, 250, 62, 0.09), rgba(33, 153, 108, 0.12)), #07110d;
+}
+
+.control-room.map-light {
+  --av-ink: #173321;
+  --av-muted: #52695a;
+  --av-border: #d6e4d0;
+  --av-light: #f4f8ef;
+  --av-accent-gradient: linear-gradient(115deg, #90fa3e 0%, #54ce61 48%, #21996c 100%);
+  background: linear-gradient(135deg, #f4ffea 0%, #edf9ef 52%, #e8f5ef 100%);
+  color: #173321;
+}
+
+.control-room:not(.map-light) .control-content {
+  background:
+    radial-gradient(ellipse at 88% 4%, rgba(33, 153, 108, 0.14), transparent 40%),
+    linear-gradient(135deg, rgba(144, 250, 62, 0.035), transparent 40%),
+    #09130e;
+}
+
+.control-room.map-light .control-content {
+  background: linear-gradient(135deg, #f5ffef 0%, #f0f8ee 54%, #eaf6ef 100%);
+}
+
+body .control-room.map-light .control-content {
+  background: linear-gradient(135deg, #f4ffea 0%, #edf9ef 52%, #e8f5ef 100%);
+}
+
+.control-room:not(.map-light) .sidebar {
+  background: linear-gradient(180deg, #0b1710, #08120e 68%, #0b1913);
+}
+
+/* Keep the brand and navigation comfortably inside the sidebar. */
+.control-room .sidebar-brand { gap: 10px; padding-inline: 18px; text-align: left; }
+.control-room .sidebar-brand-text { flex: 1; min-width: 0; text-align: left; }
+.control-room .sidebar-brand-text > div { font-size: 13px; line-height: 1.25; letter-spacing: 1.4px; white-space: nowrap; }
+.control-room .sidebar-brand-text small { margin-top: 4px; font-size: 8px; line-height: 1.3; letter-spacing: 0.55px; white-space: normal; }
+.control-room .sidebar-navigation { padding-top: 24px; }
+.control-room .nav-section-title { padding-bottom: 8px; padding-left: 13px; text-align: left; }
+.control-room .nav-label { font-size: 13px; }
+.control-room :where(.dashboard-header, .database-header, .connections-header, .control-header, .alerts-header, .environment-header, .tree-map-header, .tracking-header, .support-header) { text-align: left; }
+.control-room :where(.panel-header, .panel-header > div, .activity-info, .activity-time, .connection-card-content, .environment-panel-header, .alerts-panel-header, .control-panel-header, .support-panel-header) { text-align: left; }
+.control-room .panel-header { min-height: 78px; padding: 17px 22px; }
+.control-room .panel-kicker { font-size: 12px; line-height: 1.35; }
+.control-room .panel-header h2 { font-size: 16px; line-height: 1.35; }
+
+.control-room:not(.map-light) .topbar {
+  background: linear-gradient(100deg, #101d14, #10221a);
+  border-color: rgba(144, 250, 62, 0.18);
+}
+
+.control-room.map-light .sidebar {
+  background: linear-gradient(180deg, #f7fff1, #eff8ed 68%, #e9f5ee);
+  border-color: #cfe4ca;
+}
+
+.control-room.map-light .topbar {
+  background: linear-gradient(100deg, #fbfff8, #eff9f1);
+  border-color: #cfe4ca;
+}
+
+.control-room .nav-section-title {
+  color: var(--av-muted);
+  font-size: 11px;
+  letter-spacing: 0.13em;
+}
+
+.control-room .nav-item {
+  border-radius: 6px;
+  margin-block: 3px;
+  color: var(--av-muted);
+}
+
+.control-room:not(.map-light) .sidebar .nav-item.active,
+.control-room.map-light .sidebar .nav-item.active {
+  background-image: var(--av-accent-gradient);
+  color: #102515;
+  box-shadow: 0 5px 18px rgba(33, 153, 108, 0.18);
+}
+
+.control-room .nav-item.active .nav-icon { color: #183b24; }
+
+.control-room .control-content {
+  padding: clamp(18px, 2vw, 32px);
+}
+
+.control-room :where(.dashboard-main-grid, .dashboard-lower-grid, .environment-top-grid, .environment-bottom-grid, .control-grid, .connections-grid, .analysis-grid, .tree-map-grid) {
+  gap: clamp(12px, 1.1vw, 18px);
+}
+
+.control-room :where(.dashboard-page, .database-page, .connections-page, .control-page, .alerts-page, .environment-page, .tree-map-page, .live-tracking-page, .support-page) {
+  width: 100%;
+  max-width: 1600px;
+  margin-inline: auto;
+}
+
+.control-room .live-tracking-page {
+  padding: 0 0 36px;
+}
+
+.control-room :where(.dashboard-header, .database-header, .connections-header, .control-header, .alerts-header, .environment-header, .tree-map-header, .tracking-header, .support-header) {
+  align-items: flex-end;
+  gap: clamp(16px, 2vw, 30px);
+}
+
+.control-room:not(.map-light) .control-content :is(.stat-card, .dashboard-panel, .database-summary-card, .database-toolbar, .database-panel, .connection-summary-card, .network-health, .connections-toolbar, button.connection-card, .alert-summary-card, .alert-operations, .alerts-toolbar, .alerts-panel, .wind-main-card, .wind-card, .metric-card, .control-mode-card, .control-panel, .system-live-summary > div, .system-service-card, .environment-panel, .zone-card, .support-summary-card, .operations-banner, .channel-card, .support-panel, .analysis-card, .pipeline-card, .results-card, .processed-video-section, .tree-map-layout, .tree-map-side-panel, .tree-map-summary > div, .tree-map-summary > button, .connection-detail-drawer, .tree-detail-drawer, .add-tree-modal, .alert-detail-drawer) {
+  border-color: rgba(126, 191, 117, 0.3);
+  background-image: linear-gradient(135deg, rgba(144, 250, 62, 0.085), rgba(33, 153, 108, 0.12));
+}
+
+.control-room.map-light .control-content :is(.stat-card, .dashboard-panel, .database-summary-card, .database-toolbar, .database-panel, .connection-summary-card, .network-health, .connections-toolbar, button.connection-card, .alert-summary-card, .alert-operations, .alerts-toolbar, .alerts-panel, .wind-main-card, .wind-card, .metric-card, .control-mode-card, .control-panel, .system-live-summary > div, .system-service-card, .environment-panel, .zone-card, .support-summary-card, .operations-banner, .channel-card, .support-panel, .analysis-card, .pipeline-card, .results-card, .processed-video-section, .tree-map-layout, .tree-map-side-panel, .tree-map-summary > div, .tree-map-summary > button, .connection-detail-drawer, .tree-detail-drawer, .add-tree-modal, .alert-detail-drawer) {
+  border-color: #cfe4ca;
+  background-image: linear-gradient(135deg, rgba(144, 250, 62, 0.18), rgba(33, 153, 108, 0.11));
+}
+
+/* Bring the tiny dashboard labels up to a comfortable reading size. */
+.control-room p,
+.control-room span,
+.control-room small,
+.control-room label,
+.control-room th,
+.control-room td,
+.control-room button,
+.control-room input,
+.control-room select,
+.control-room textarea {
+  font-size: max(12px, 0.8em);
+}
+
+.control-room [class*="label"],
+.control-room [class*="eyebrow"],
+.control-room [class*="kicker"],
+.control-room [class*="caption"],
+.control-room [class*="timestamp"],
+.control-room [class*="metadata"],
+.control-room [class*="description"],
+.control-room [class*="type"] {
+  font-size: max(12px, 0.8em) !important;
+}
+
+.control-room:not(.map-light) [class*="card-label"] { color: #c4d2c4; }
+.control-room.map-light [class*="card-label"] { color: #405747; }
+
+.control-room .connection-card-content h3,
+.control-room .system-service-card h3 {
+  font-size: 16px !important;
+}
+
+.control-room .connection-card-content p {
+  font-size: 13px !important;
+}
+
+.control-room:not(.map-light) .connection-card-content h3,
+.control-room:not(.map-light) .system-service-card h3 { color: #edf6e9; }
+.control-room.map-light .connection-card-content h3,
+.control-room.map-light .system-service-card h3 { color: #203127; }
+.control-room:not(.map-light) .connection-card-content p { color: #c4d2c4; }
+.control-room.map-light .connection-card-content p { color: #405747; }
+
+.control-room .connection-data span { font-size: 12px !important; }
+.control-room:not(.map-light) :where(.connection-type, .connection-data span, .health-metrics span, .network-health-left span) { color: #b9cbb9; }
+.control-room.map-light :where(.connection-type, .connection-data span, .health-metrics span, .network-health-left span) { color: #425b48; }
+.control-room .connection-data strong,
+.control-room .health-metrics strong,
+.control-room .network-health-left strong,
+.control-room .system-service-foot strong,
+.control-room .last-sync strong {
+  font-size: 12px !important;
+}
+.control-room:not(.map-light) .connection-data strong,
+.control-room:not(.map-light) .health-metrics strong { color: #d0ded0; }
+.control-room.map-light .connection-data strong,
+.control-room.map-light .health-metrics strong { color: #354e3b; }
+
+.control-room :where(p, span, small, label, th, td) {
+  line-height: 1.45;
+}
+
+.control-room :where([class*="eyebrow"], [class*="kicker"], [class*="caption"], [class*="helper"], [class*="metadata"], [class*="timestamp"]) {
+  color: var(--av-muted);
+  letter-spacing: 0.08em;
+}
+
+.control-room :where(button, input, select, textarea):focus-visible {
+  outline: 3px solid color-mix(in srgb, var(--av-leaf) 65%, white);
+  outline-offset: 2px;
+}
+
+.control-room:not(.map-light) :where(.nav-item.active, .database-add, .analysis-actions button, .add-tree-submit) {
+  background-image: var(--av-accent-gradient);
+  color: #102515;
+}
+
+.control-room.map-light :where(.nav-item.active, .database-add, .analysis-actions button, .add-tree-submit) {
+  background-image: var(--av-accent-gradient);
+  color: #173321;
+}
+
+.control-room.map-light :where(a, .database-eyebrow, .connections-eyebrow, .control-eyebrow, .dashboard-eyebrow, .alerts-eyebrow, .environment-eyebrow, .support-eyebrow, .section-eyebrow) {
+  color: #287534;
+}
+
+.control-room.map-light :where(.database-summary-card, .database-toolbar, .database-panel, .connection-summary-card, .network-health, .connections-toolbar, .connection-card, .stat-card, .dashboard-panel, .alert-summary-card, .alerts-panel, .wind-main-card, .wind-card, .metric-card, .control-mode-card, .control-panel, .support-panel, .pipeline-card, .results-card, .analysis-card, .processed-video-section) {
+  border-color: var(--av-border);
+}
+
+.control-room:not(.map-light) :where(p, small, label, th, td) { color: #c4d2c4; }
+.control-room.map-light :where(p, small, label, th, td) { color: #405747; }
+
+.control-room:not(.map-light) :where([class*="subtitle"], [class*="description"], [class*="metadata"], [class*="timestamp"], [class*="helper"], [class*="kicker"], [class*="eyebrow"], [class*="caption"], [class*="empty"]) {
+  color: #bdcdbd;
+}
+
+.control-room.map-light :where([class*="subtitle"], [class*="description"], [class*="metadata"], [class*="timestamp"], [class*="helper"], [class*="kicker"], [class*="eyebrow"], [class*="caption"], [class*="empty"]) {
+  color: #4e6553;
+}
+
+@media (max-width: 760px) {
+  .control-room p,
+  .control-room span,
+  .control-room small,
+  .control-room label,
+  .control-room th,
+  .control-room td {
+    font-size: max(12px, 0.86em);
+  }
+}
+

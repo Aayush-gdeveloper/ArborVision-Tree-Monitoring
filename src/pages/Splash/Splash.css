@@ -1,0 +1,425 @@
+.splash-screen {
+  width: 100vw;
+  height: 100vh;
+
+  background:
+    radial-gradient(
+      circle at center,
+      #173a2a 0%,
+      #0b1d15 35%,
+      #07110d 65%,
+      #050806 100%
+    );
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  overflow: hidden;
+  position: relative;
+
+  color: #f2f5ef;
+
+  font-family:
+    Inter,
+    -apple-system,
+    BlinkMacSystemFont,
+    "Segoe UI",
+    sans-serif;
+}
+
+
+/* Subtle background grid */
+
+.splash-screen::before {
+  content: "";
+
+  position: absolute;
+  inset: 0;
+
+  background-image:
+    linear-gradient(
+      rgba(120, 160, 130, 0.035) 1px,
+      transparent 1px
+    ),
+    linear-gradient(
+      90deg,
+      rgba(120, 160, 130, 0.035) 1px,
+      transparent 1px
+    );
+
+  background-size: 50px 50px;
+
+  mask-image: radial-gradient(
+    ellipse at center,
+    black 20%,
+    transparent 75%
+  );
+}
+
+
+/* Main content */
+
+.splash-content {
+  position: relative;
+  z-index: 2;
+
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+
+  text-align: center;
+
+  animation: contentAppear 1.2s ease-out forwards;
+}
+
+
+/* Logo */
+
+.logo-wrapper {
+  width: 230px;
+  height: 180px;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  animation: logoEnter 1.5s cubic-bezier(0.22, 1, 0.36, 1)
+    forwards;
+}
+
+.splash-logo {
+  width: 100%;
+  height: 100%;
+
+  object-fit: contain;
+
+  filter:
+    drop-shadow(0 0 18px rgba(110, 210, 80, 0.18));
+
+  animation: logoGlow 3s ease-in-out infinite;
+}
+
+
+/* Brand */
+
+.brand-name {
+  margin-top: 8px;
+
+  font-size: 36px;
+  font-weight: 600;
+
+  letter-spacing: 5px;
+
+  color: #f4f6f2;
+
+  animation: textReveal 1s ease-out 0.6s both;
+}
+
+.brand-name span {
+  color: #8fca42;
+}
+
+
+/* Subtitle */
+
+.brand-subtitle {
+  margin-top: 10px;
+
+  font-size: 11px;
+  font-weight: 500;
+
+  letter-spacing: 3px;
+
+  color: #9ca99f;
+
+  animation: textReveal 1s ease-out 0.8s both;
+}
+
+
+/* Divider */
+
+.splash-divider {
+  width: 220px;
+  height: 1px;
+
+  margin: 26px 0 18px;
+
+  background: linear-gradient(
+    90deg,
+    transparent,
+    #608e4a,
+    transparent
+  );
+
+  animation: dividerReveal 1s ease-out 1s both;
+}
+
+
+/* Status */
+
+.system-status {
+  display: flex;
+  align-items: center;
+  gap: 9px;
+
+  font-size: 10px;
+  font-weight: 600;
+
+  letter-spacing: 2px;
+
+  color: #aeb9b1;
+
+  animation: textReveal 1s ease-out 1.1s both;
+}
+
+
+.status-dot {
+  width: 7px;
+  height: 7px;
+
+  border-radius: 50%;
+
+  background: #8fca42;
+
+  box-shadow:
+    0 0 7px rgba(143, 202, 66, 0.8);
+
+  animation: statusPulse 1.5s ease-in-out infinite;
+}
+
+
+/* Loading */
+
+.loading-container {
+  width: 260px;
+
+  margin-top: 22px;
+
+  animation: textReveal 1s ease-out 1.2s both;
+}
+
+
+.loading-bar {
+  width: 100%;
+  height: 2px;
+
+  background: rgba(255, 255, 255, 0.09);
+
+  overflow: hidden;
+}
+
+
+.loading-progress {
+  width: 0%;
+  height: 100%;
+
+  background: #8fca42;
+
+  box-shadow:
+    0 0 8px rgba(143, 202, 66, 0.5);
+
+  animation: loadingProgress 3.2s
+    cubic-bezier(0.4, 0, 0.2, 1)
+    forwards;
+}
+
+
+.loading-text {
+  margin-top: 9px;
+
+  font-size: 8px;
+  letter-spacing: 2px;
+
+  color: #69766e;
+}
+
+
+/* System checks */
+
+.system-checks {
+  display: flex;
+
+  gap: 25px;
+
+  margin-top: 26px;
+
+  animation: textReveal 1s ease-out 1.4s both;
+}
+
+
+.check-item {
+  display: flex;
+  align-items: center;
+
+  gap: 6px;
+
+  font-size: 8px;
+
+  letter-spacing: 1.5px;
+
+  color: #707c74;
+}
+
+
+.check-icon {
+  font-size: 6px;
+
+  color: #7fb441;
+
+  animation: checkBlink 1.8s ease-in-out infinite;
+}
+
+
+.check-item:nth-child(2) .check-icon {
+  animation-delay: 0.3s;
+}
+
+
+.check-item:nth-child(3) .check-icon {
+  animation-delay: 0.6s;
+}
+
+
+/* Security text */
+
+.security-text {
+  margin-top: 35px;
+
+  font-size: 7px;
+
+  letter-spacing: 2px;
+
+  color: #4e5a52;
+
+  animation: textReveal 1s ease-out 1.6s both;
+}
+
+
+/* Animations */
+
+@keyframes logoEnter {
+  from {
+    opacity: 0;
+    transform: scale(0.82) translateY(15px);
+  }
+
+  to {
+    opacity: 1;
+    transform: scale(1) translateY(0);
+  }
+}
+
+
+@keyframes logoGlow {
+  0%,
+  100% {
+    filter:
+      drop-shadow(0 0 14px rgba(110, 210, 80, 0.12));
+  }
+
+  50% {
+    filter:
+      drop-shadow(0 0 25px rgba(110, 210, 80, 0.28));
+  }
+}
+
+
+@keyframes contentAppear {
+  from {
+    opacity: 0;
+  }
+
+  to {
+    opacity: 1;
+  }
+}
+
+
+@keyframes textReveal {
+  from {
+    opacity: 0;
+    transform: translateY(8px);
+  }
+
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+
+@keyframes dividerReveal {
+  from {
+    opacity: 0;
+    width: 0;
+  }
+
+  to {
+    opacity: 1;
+    width: 220px;
+  }
+}
+
+
+@keyframes loadingProgress {
+  from {
+    width: 0%;
+  }
+
+  to {
+    width: 100%;
+  }
+}
+
+
+@keyframes statusPulse {
+  0%,
+  100% {
+    opacity: 0.45;
+    transform: scale(0.85);
+  }
+
+  50% {
+    opacity: 1;
+    transform: scale(1);
+  }
+}
+
+
+@keyframes checkBlink {
+  0%,
+  100% {
+    opacity: 0.35;
+  }
+
+  50% {
+    opacity: 1;
+  }
+}
+
+
+/* Mac / smaller screens */
+
+@media (max-width: 600px) {
+
+  .logo-wrapper {
+    width: 190px;
+    height: 150px;
+  }
+
+  .brand-name {
+    font-size: 27px;
+    letter-spacing: 4px;
+  }
+
+  .brand-subtitle {
+    font-size: 9px;
+    letter-spacing: 2px;
+  }
+
+  .system-checks {
+    gap: 12px;
+  }
+
+}

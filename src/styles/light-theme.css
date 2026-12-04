@@ -1,0 +1,171 @@
+.control-room.map-light,
+.control-room.map-light .control-content { background:#f3f6f2; color:#293a2e; }
+.control-room.map-light .topbar { background:rgba(255,255,255,.97); border-color:#dfe7df; }
+.control-room.map-light .topbar-online-dot { background:#79ae48; box-shadow:0 0 7px #79ae4866; }
+
+.control-room.map-light .database-page,
+.control-room.map-light .connections-page,
+.control-room.map-light .control-page,
+.control-room.map-light .dashboard-page,
+.control-room.map-light .alerts-page,
+.control-room.map-light .environment-page,
+.control-room.map-light .support-page { color:#293a2e; }
+
+.control-room.map-light .database-header h1,
+.control-room.map-light .connections-header h1,
+.control-room.map-light .control-header h1,
+.control-room.map-light .dashboard-header h1,
+.control-room.map-light .alerts-header h1,
+.control-room.map-light .environment-header h1,
+.control-room.map-light .support-header h1 { color:#203127; }
+
+.control-room.map-light .database-header p,
+.control-room.map-light .connections-header p,
+.control-room.map-light .control-header p,
+.control-room.map-light .dashboard-header p,
+.control-room.map-light .alerts-header p,
+.control-room.map-light .environment-header p,
+.control-room.map-light .support-header p { color:#68796d; }
+
+.control-room.map-light .database-eyebrow,
+.control-room.map-light .connections-eyebrow,
+.control-room.map-light .control-eyebrow,
+.control-room.map-light .dashboard-eyebrow,
+.control-room.map-light .alerts-eyebrow,
+.control-room.map-light .environment-eyebrow,
+.control-room.map-light .support-eyebrow { color:#5b8d3c; }
+
+.control-room.map-light .database-summary-card,
+.control-room.map-light .database-toolbar,
+.control-room.map-light .database-panel,
+.control-room.map-light .connection-summary-card,
+.control-room.map-light .network-health,
+.control-room.map-light .connections-toolbar,
+.control-room.map-light .connection-card,
+.control-room.map-light .stat-card,
+.control-room.map-light .dashboard-panel,
+.control-room.map-light .alert-summary-card,
+.control-room.map-light .alert-operations,
+.control-room.map-light .alerts-toolbar,
+.control-room.map-light .alerts-panel,
+.control-room.map-light .wind-main-card,
+.control-room.map-light .wind-card,
+.control-room.map-light .metric-card,
+.control-room.map-light .control-mode-card,
+.control-room.map-light .control-panel,
+.control-room.map-light .support-summary-card,
+.control-room.map-light .operations-banner,
+.control-room.map-light .channel-card,
+.control-room.map-light .support-panel {
+  background:#fff;
+  border-color:#dce5dc;
+  box-shadow:0 2px 9px rgba(35,57,39,.035);
+}
+
+.control-room.map-light .database-table th { background:#f6f9f5; color:#718074; border-color:#e5ece5; }
+.control-room.map-light .database-table td { border-color:#edf1ed; }
+.control-room.map-light .database-tree-id,
+.control-room.map-light .species-name,
+.control-room.map-light .database-location,
+.control-room.map-light .database-confidence,
+.control-room.map-light .tree-height,
+.control-room.map-light .last-scan { color:#526759; }
+.control-room.map-light .database-toolbar,
+.control-room.map-light .database-search,
+.control-room.map-light .database-filter { color:#647568; }
+.control-room.map-light .database-search { background:#f8faf7; border-color:#e3ebe2; }
+.control-room.map-light .database-search input { color:#34493a; }
+.control-room.map-light .database-search input::placeholder { color:#89978b; }
+.control-room.map-light .database-filter select { color:#526759; }
+.control-room.map-light .database-result-count,
+.control-room.map-light .database-result-count strong { color:#637669; }
+.control-room.map-light .database-pagination { color:#68796d; }
+.control-room.map-light .database-pagination button { color:#587044; border-color:#dce5dc; }
+.control-room.map-light .tree-detail-drawer,
+.control-room.map-light .add-tree-modal { background:#fff; border-color:#dce5dc; }
+.control-room.map-light .drawer-header h2,
+.control-room.map-light .drawer-details strong { color:#273a2e; }
+.control-room.map-light .drawer-header span,
+.control-room.map-light .drawer-details span,
+.control-room.map-light .drawer-section-title { color:#718074; }
+.control-room.map-light .add-tree-modal input,
+.control-room.map-light .add-tree-modal select { background:#f8faf7; color:#34493a; border-color:#dce5dc; }
+
+.control-room.map-light .connections-header h1,
+.control-room.map-light .connections-toolbar h2,
+.control-room.map-light .connection-card-content h3,
+.control-room.map-light .connection-summary-card strong,
+.control-room.map-light .health-metrics strong { color:#273a2e; }
+.control-room.map-light .connections-header p,
+.control-room.map-light .connection-card-content p,
+.control-room.map-light .connection-type,
+.control-room.map-light .connection-data span,
+.control-room.map-light .health-metrics span { color:#718074; }
+.control-room.map-light .connections-toolbar-kicker,
+.control-room.map-light .network-health-left span { color:#657669; }
+.control-room.map-light .network-health-left strong { color:#4f7d38; }
+.control-room.map-light .connection-filters button,
+.control-room.map-light .connections-refresh,
+.control-room.map-light .network-state { color:#587044; border-color:#dce5dc; }
+.control-room.map-light .connection-filters button:hover,
+.control-room.map-light .connection-filters .connection-filter-active { color:#456b32; background:#f2f8ee; }
+.control-room.map-light .connection-detail-drawer { background:#fff; border-color:#dce5dc; }
+.control-room.map-light .drawer-connection-details span,
+.control-room.map-light .connection-disclaimer { color:#718074; }
+
+.control-room.map-light .control-mode-card,
+.control-room.map-light .control-panel,
+.control-room.map-light .control-stat,
+.control-room.map-light .control-field,
+.control-room.map-light .select-control { color:#34493a; border-color:#e1e9e0; }
+.control-room.map-light .mode-information strong,
+.control-room.map-light .control-panel h2,
+.control-room.map-light .control-stat strong { color:#273a2e; }
+.control-room.map-light .mode-information span,
+.control-room.map-light .mode-information small,
+.control-room.map-light .control-panel-kicker,
+.control-room.map-light .control-stat span { color:#718074; }
+
+.control-room.map-light .stat-value,
+.control-room.map-light .panel-header h2,
+.control-room.map-light .alerts-panel h2,
+.control-room.map-light .environment-page h2,
+.control-room.map-light .support-panel h2 { color:#273a2e; }
+.control-room.map-light .stat-label,
+.control-room.map-light .stat-description,
+.control-room.map-light .panel-kicker,
+.control-room.map-light .alerts-toolbar,
+.control-room.map-light .environment-page span,
+.control-room.map-light .support-page span { color:#718074; }
+
+.control-room.map-light .topbar-time span,
+.control-room.map-light .topbar-system span { color:#7c897e; }
+.control-room.map-light .topbar-time strong,
+.control-room.map-light .topbar-system strong { color:#455d4a; }
+
+.connections-error { display:flex; align-items:center; gap:9px; padding:12px 15px; margin-bottom:12px; border:1px solid #e9c8bf; background:#fff7f4; color:#a24736; font-size:12px; }
+.connections-empty { padding:30px; color:#77847c; }
+.connection-card { width:100%; text-align:left; color:inherit; font:inherit; }
+.status-card-not_configured { border-color:rgba(110,125,112,.18); }
+.status-not_configured { color:#78847a; }
+.status-not_configured span { background:#87948a; }
+.connection-state-offline span { background:#c65f53; box-shadow:none; }
+.connection-disclaimer { margin:20px 0; color:#68756d; font-size:11px; line-height:1.6; }
+.connection-detail-overlay { position:fixed; inset:0; z-index:1000; display:flex; justify-content:flex-end; background:rgba(0,0,0,.48); }
+.connection-detail-drawer { width:390px; max-width:90vw; height:100%; padding:24px; box-sizing:border-box; overflow:auto; border-left:1px solid #28352c; background:#0b120e; }
+.connection-detail-drawer .drawer-header { display:flex; justify-content:space-between; align-items:flex-start; padding-bottom:18px; border-bottom:1px solid #263129; }
+.connection-detail-drawer .drawer-header span,
+.drawer-connection-details span { color:#78847a; font-size:9px; letter-spacing:1px; }
+.connection-detail-drawer .drawer-header h2 { margin:7px 0; font-size:20px; }
+.connection-detail-drawer .drawer-header button { border:0; background:transparent; color:inherit; font-size:22px; cursor:pointer; }
+.drawer-connection-status { display:flex; align-items:center; gap:12px; margin:18px 0; }
+.drawer-connection-status div { display:grid; gap:4px; }
+.drawer-connection-details { display:grid; gap:14px; }
+.drawer-connection-details div { display:grid; gap:5px; padding-bottom:12px; border-bottom:1px solid #263129; }
+.drawer-connection-details strong { overflow-wrap:anywhere; font-size:12px; font-weight:500; }
+
+@media (max-width:850px) {
+  .control-room.map-light .health-metrics { gap:14px; }
+  .control-room.map-light .connections-summary { grid-template-columns:repeat(2,minmax(0,1fr)); }
+}
+

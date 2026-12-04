@@ -1,0 +1,43 @@
+.control-room {
+  min-height: 100vh;
+
+  background: #080d0a;
+
+  color: #edf2ed;
+}
+
+
+.control-main {
+  min-height: 100vh;
+
+  margin-left: 250px;
+
+  transition: margin-left 0.25s ease;
+}
+
+
+.control-content {
+  min-height: calc(100vh - 72px);
+
+  padding: 30px;
+
+  background:
+    radial-gradient(
+      circle at 80% 20%,
+      rgba(54, 105, 68, 0.055),
+      transparent 30%
+    ),
+    #080d0a;
+}
+
+
+@media (max-width: 700px) {
+
+  .control-main {
+    margin-left: 76px;
+  }
+
+  .control-content {
+    padding: 20px;
+  }
+}
